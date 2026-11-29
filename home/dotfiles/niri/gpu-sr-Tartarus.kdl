@@ -1,0 +1,9 @@
+spawn-sh-at-startup "sleep 5 && mkdir -p /mnt/backup/clips/ && gpu-screen-recorder -w portal -restore-portal-session yes -f 60 -r 30 -c mp4 -a alsa_input.usb-TC-Helicon_GoXLR-00.HiFi__Headset__source -a alsa_output.usb-TC-Helicon_GoXLR-00.HiFi__Speaker__sink.monitor -a alsa_output.usb-TC-Helicon_GoXLR-00.HiFi__Headphones__sink.monitor -o /mnt/backup/clips/"
+
+
+
+binds {
+  Mod+Alt+F10 hotkey-overlay-title="Save Replay (GSR)" {
+    spawn "pkill" "-SIGUSR1" "-f" "gpu-screen-recorder";
+  }
+}

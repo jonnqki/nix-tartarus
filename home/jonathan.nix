@@ -95,6 +95,7 @@ in
     lavat
     sl
     cava
+    ncdu
     unimatrix
     ternimal
     cowsay
@@ -115,8 +116,8 @@ in
     clang-tools
     python3
     tree-sitter
+    vscodium
     claude-code
-    ncdu
 
     # Wayland desktop shell & utilities
     xwayland-satellite
@@ -168,6 +169,8 @@ in
       # Cursor glides to its new position instead of jumping (Neovide-style).
       # Other effects in that repo: cursor_sweep, cursor_tail, ripple_cursor, sonic_boom_cursor.
       "custom-shader" = "${ghostty-cursor-shaders}/ghostty/cursor_warp.glsl";
+      # Don't ask "Close Terminal?" when a process is still running.
+      "confirm-close-surface" = false;
     };
   };
 
@@ -366,8 +369,8 @@ in
         #Image viewe
         img = [
           {
-            run = ''imv "$@" '';
-            orpan = true;
+            run = "imv %s";
+            orphan = true;
             desc = "imv";
             for = "unix";
           }
@@ -375,7 +378,7 @@ in
         #Video Player
         video = [
           {
-            run = ''mpv "$@"'';
+            run = "mpv --force-window %s";
             orphan = true;
             desc = "mpv";
             for = "unix";
@@ -385,13 +388,13 @@ in
 
       open = {
         # Use 'prepend_rules' so custom apps take over xdg-open
-        prpend_rules = [
+        prepend_rules = [
           {
             mime = "image/*";
-            use = "image";
+            use = "img";
           }
           {
-            mime = "video/&";
+            mime = "video/*";
             use = "video";
           }
         ];
@@ -422,6 +425,10 @@ in
 
   programs.mpv = {
     enable = true;
+    bindings = {
+      "A" =
+        ''cycle-values lavfi-complex "[aid1][aid2][aid3]amix=inputs=3:normalize=0[ao]" "[aid1]anull[ao]" "[aid2]anull[ao]" "[aid3]anull[ao]"'';
+    };
     config = {
       hwdec = "auto-safe"; # uses Nvidia gpu for decoding
       save-position-on-quit = true; # resumes where you leave off

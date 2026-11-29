@@ -81,6 +81,12 @@ input {
 include "outputs.kdl"
 
 
+
+
+//gpu-sr-Tartarus import
+include "gpu-sr-Tartarus.kdl"
+
+
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
 // https://yalter.github.io/niri/Configuration:-Layout

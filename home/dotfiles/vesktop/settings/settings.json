@@ -493,7 +493,8 @@
             "enabled": false
         },
         "Translate": {
-            "enabled": true
+            "enabled": true,
+            "autoTranslate": false
         },
         "TypingIndicator": {
             "enabled": false
@@ -555,7 +556,8 @@
             "overrideCommonKeybinds": true
         },
         "WebScreenShareFixes": {
-            "enabled": true
+            "enabled": true,
+            "betterCodecs": false
         },
         "WhoReacted": {
             "enabled": false
@@ -571,7 +573,7 @@
         },
         "NoTrack": {
             "enabled": true,
-            "disableAnalytics": true,
+            "disableAnalytics": false,
             "allowBadgeTracking": true
         },
         "Settings": {
@@ -624,6 +626,9 @@
         },
         "FixDiscordCss": {
             "enabled": true
+        },
+        "BetterYouTubeEmbeds": {
+            "enabled": false
         }
     },
     "uiElements": {
@@ -640,7 +645,8 @@
         "authenticated": true,
         "url": "https://api.vencord.dev/",
         "settingsSync": true,
-        "settingsSyncVersion": 1794944515035
+        "settingsSyncVersion": 1795756021487
     },
-    "nativeTitleBar": false
+    "nativeTitleBar": false,
+    "disableBackgroundOptimization": true
 }

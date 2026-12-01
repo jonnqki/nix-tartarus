@@ -15,7 +15,7 @@
     "de",
     "wm",
     "terminal",
-    "cpu",
+    //"cpu",
     "gpu",
     "memory",
     "kernal",

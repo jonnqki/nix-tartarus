@@ -27,5 +27,7 @@
   xdg.portal = {
     enable = true;
     extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+    #Make gtk (reads gsettings)
+    config.niri."org.freedesktop.impl.portal.Settings" = [ "gtk" ];
   };
 }

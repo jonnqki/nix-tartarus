@@ -1,4 +1,4 @@
-# Adding a new machine (e.g. Mementos, the laptop)
+# Adding a new machine (e.g. Momentos, the laptop)
 
 How this repo decides which machine is which, and the steps to add a new one.
 
@@ -8,7 +8,7 @@ Every machine is built from the shared parts **plus its own host folder**:
 
 ```
 Tartarus = modules/ + home/jonathan.nix + hosts/tartarus/  (+ home/tartarus.nix)
-Mementos = modules/ + home/jonathan.nix + hosts/mementos/  (+ home/mementos.nix)
+Momentos = modules/ + home/jonathan.nix + hosts/momentos/  (+ home/momentos.nix)
 ```
 
 | Where something lives | Which machines get it |
@@ -35,7 +35,7 @@ It then builds the entry in `flake.nix` that has the same name.
 
 `/etc/hostname` is generated from `networking.hostName` in `hosts/<name>/default.nix`, so the name in the host file and the name in `flake.nix` **must match exactly**, including capital letters. Don't edit `/etc/hostname` or anything in `/etc/nixos` by hand. NixOS doesn't use `/etc/nixos` with this flake.
 
-A fresh install is called `nixos`, so the **first** build has to name the machine explicitly (`#Mementos`). After that, plain `rebuild` works.
+A fresh install is called `nixos`, so the **first** build has to name the machine explicitly (`#Momentos`). After that, plain `rebuild` works.
 
 ## Steps
 
@@ -77,11 +77,11 @@ cd ~/nixos-config
 **Hardware file.** The installer generates it for this exact machine:
 
 ```sh
-mkdir -p hosts/mementos
-cp /etc/nixos/hardware-configuration.nix hosts/mementos/
+mkdir -p hosts/momentos
+cp /etc/nixos/hardware-configuration.nix hosts/momentos/
 ```
 
-**`hosts/mementos/default.nix`:**
+**`hosts/momentos/default.nix`:**
 
 ```nix
 { config, pkgs, ... }:
@@ -89,7 +89,7 @@ cp /etc/nixos/hardware-configuration.nix hosts/mementos/
 {
   imports = [ ./hardware-configuration.nix ];
 
-  networking.hostName = "Mementos";
+  networking.hostName = "Momentos";
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
@@ -103,7 +103,7 @@ cp /etc/nixos/hardware-configuration.nix hosts/mementos/
   # NVIDIA: see "GTX 960 notes" below. Do NOT copy Tartarus's NVIDIA block.
 
   # Home Manager bits only for this machine
-  home-manager.users.jonathan.imports = [ ../../home/mementos.nix ];
+  home-manager.users.jonathan.imports = [ ../../home/momentos.nix ];
 
   # Copy this value from /etc/nixos/configuration.nix on the new machine.
   # Never change it afterwards.
@@ -111,19 +111,19 @@ cp /etc/nixos/hardware-configuration.nix hosts/mementos/
 }
 ```
 
-**`home/mementos.nix`:**
+**`home/momentos.nix`:**
 
 ```nix
-# Home Manager bits that only make sense on Mementos (laptop).
+# Home Manager bits that only make sense on Momentos (laptop).
 { ... }:
 
 {
   # Screen layout. config.kdl includes "outputs.kdl"; each machine supplies its own.
-  xdg.configFile."niri/outputs.kdl".source = ./dotfiles/niri/outputs-mementos.kdl;
+  xdg.configFile."niri/outputs.kdl".source = ./dotfiles/niri/outputs-momentos.kdl;
 }
 ```
 
-**`home/dotfiles/niri/outputs-mementos.kdl`.** The laptop panel is usually `eDP-1`. Check with `niri msg outputs` once niri is running, and adjust:
+**`home/dotfiles/niri/outputs-momentos.kdl`.** The laptop panel is usually `eDP-1`. Check with `niri msg outputs` once niri is running, and adjust:
 
 ```kdl
 output "eDP-1" {
@@ -136,7 +136,7 @@ output "eDP-1" {
 ```nix
 nixosConfigurations = {
   "Tartarus" = mkHost ./hosts/tartarus;
-  "Mementos" = mkHost ./hosts/mementos;
+  "Momentos" = mkHost ./hosts/momentos;
 };
 ```
 
@@ -146,10 +146,10 @@ Flakes ignore files git doesn't know about, so use `git add -A`, not `-u`:
 
 ```sh
 git add -A
-sudo nixos-rebuild switch --flake ~/nixos-config#Mementos --option experimental-features 'nix-command flakes'
+sudo nixos-rebuild switch --flake ~/nixos-config#Momentos --option experimental-features 'nix-command flakes'
 ```
 
-- `#Mementos` builds that entry, because the machine is still called `nixos`.
+- `#Momentos` builds that entry, because the machine is still called `nixos`.
 - `--option ...` turns on flakes for this one command. The config enables them permanently after this.
 
 Then reboot. From now on, `rebuild` and `update` work normally.
@@ -159,7 +159,7 @@ Then reboot. From now on, `rebuild` and `update` work normally.
 On the new machine:
 
 ```sh
-git commit -m "add Mementos (laptop)"
+git commit -m "add Momentos (laptop)"
 git push
 ```
 
@@ -169,7 +169,7 @@ On Tartarus:
 git pull
 ```
 
-## GTX 960 notes (Mementos)
+## GTX 960 notes (Momentos)
 
 - The GTX 960 is a **Maxwell** card. It needs `hardware.nvidia.open = false;`. The open kernel module only supports GTX 16xx / RTX 20xx and newer.
 - The current driver no longer supports Maxwell. Use the **legacy 580** driver branch instead of `nvidiaPackages.stable`, and check the exact attribute name in nixpkgs at the time.

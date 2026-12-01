@@ -228,6 +228,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -256,6 +257,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -264,11 +266,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@winit"]
     box_height = 196.0
     box_width = 810.0
-    cx = 1254.0
-    cy = 1366.0
+    cx = 627.0
+    cy = 800.0
     output = "winit"
-    placement_height = 1366.0
-    placement_width = 2560.0
+    placement_height = 800.0
+    placement_width = 1280.0
     rotation = 0.0
     type = "login_box"
 
@@ -284,6 +286,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -471,16 +474,16 @@ directory = "/home/jonathan/Pictures/Wallpapers"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-7jxz5e.jpg"
+    path = "/home/jonathan/Pictures/Wallpapers/nix_store.png"
 
     [wallpaper.last]
-    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-7jxz5e.jpg"
+    path = "/home/jonathan/Pictures/Wallpapers/nix_store.png"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-7jxz5e.jpg"
+    path = "/home/jonathan/Pictures/Wallpapers/nix_store.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-7jxz5e.jpg"
+    path = "/home/jonathan/Pictures/Wallpapers/nix_store.png"
 
 [widget.audio_visualizer]
 bands = 10

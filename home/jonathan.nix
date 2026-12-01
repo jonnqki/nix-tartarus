@@ -211,6 +211,7 @@ in
       list = "ls -al";
       rebuild = "nh os switch";
       update = "nh os switch --update";
+      gsr-reset = ''pkill -SIGINT -f gpu-screen-recorder; sleep 1; rm -f ~/.config/gpu-screen-recorder/restore_token; niri msg action spawn-sh -- "$(grep -o 'mkdir.*clips/' ~/.config/niri/gpu-sr-Tartarus.kdl)"'';
     };
 
     initContent = ''

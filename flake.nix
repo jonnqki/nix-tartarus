@@ -94,6 +94,7 @@
     {
       nixosConfigurations = {
         "Tartarus" = mkHost ./hosts/tartarus;
+	"Momentos" = mkHost ./hosts/momentos;
         #Add more hosts for more machines, (up coming laptop)
       };
 

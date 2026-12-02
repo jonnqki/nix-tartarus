@@ -185,7 +185,7 @@ auto_locate = true
 
 [lockscreen]
 blurred_desktop = true
-monitors = [ "HDMI-A-1", "DP-1" ]
+monitors = [ "HDMI-A-1", "DP-1", "eDP-1" ]
 
 [lockscreen_widgets]
 enabled = true

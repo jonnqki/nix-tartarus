@@ -462,6 +462,9 @@ in
       size = 10;
     };
   };
+  # Plasma rewrites ~/.gtkrc-2.0 at login; overwrite it instead of making an
+  # .hm-bak (a second backup clashes with the first and fails HM activation).
+  gtk.gtk2.force = true;
   # GTK4 / libadwaita and the settings portal (used by Flatpaks) read this.
   dconf.settings."org/gnome/desktop/interface" = {
     cursor-theme = "miku-cursor";

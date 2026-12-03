@@ -18,5 +18,12 @@
     packages = with pkgs; [
       kdePackages.kate
     ];
+    # Every public key in ../keys/ may SSH in as jonathan (password auth is off).
+    # New machine: drop its id_ed25519.pub in keys/<name>.pub and `git add` it.
+    openssh.authorizedKeys.keyFiles =
+      let
+        dir = ../keys;
+      in
+      map (f: dir + "/${f}") (builtins.attrNames (builtins.readDir dir));
   };
 }

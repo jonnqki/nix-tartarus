@@ -97,7 +97,7 @@ order = [ "default", "test", "barszddcszcx", "new" ]
 
 [brightness]
 enable_ddcutil = true
-minimum_brightness = 0.99999997764825821
+minimum_brightness = 0.050000000000000003
 
 [calendar]
 enabled = true
@@ -478,7 +478,7 @@ screen_time_enabled = true
 builtin = "Tokyo-Night"
 community_palette = "Catppuccin Mocha Pink"
 mode = "dark"
-source = "wallpaper"
+source = "builtin"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
@@ -504,16 +504,19 @@ directory = "/home/jonathan/Pictures/Wallpapers"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/jonathan/Pictures/Wallpapers/nix_store.png"
+    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-9oegmw.jpg"
 
     [wallpaper.last]
-    path = "/home/jonathan/Pictures/Wallpapers/nix_store.png"
+    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-9oegmw.jpg"
 
     [wallpaper.monitors.DP-1]
     path = "/home/jonathan/Pictures/Wallpapers/nix_store.png"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/jonathan/Pictures/Wallpapers/nix_store.png"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-9oegmw.jpg"
 
 [widget.audio_visualizer]
 bands = 10

@@ -254,6 +254,18 @@ in
         IdentityFile = "~/.ssh/id_ed25519";
         IdentitiesOnly = "yes";
       };
+      tartarus = {
+        HostName = "192.168.1.71";
+        User = "jonathan";
+        IdentityFile = "~/.ssh/id_ed25519";
+        IdentitiesOnly = "yes";
+      };
+      momentos = {
+        HostName = "192.168.1.82";
+        User = "jonathan";
+        IdentityFile = "~/.ssh/id_ed25519";
+        IdentitiesOnly = "yes";
+      };
     };
   };
 

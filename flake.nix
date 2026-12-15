@@ -14,6 +14,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Helium (Chromium-based browser) isn't in nixpkgs; community flake
+    helium = {
+      url = "github:AlvaroParker/helium-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -94,7 +100,7 @@
     {
       nixosConfigurations = {
         "Tartarus" = mkHost ./hosts/tartarus;
-	"Momentos" = mkHost ./hosts/momentos;
+        "Momentos" = mkHost ./hosts/momentos;
         #Add more hosts for more machines, (up coming laptop)
       };
 

@@ -137,6 +137,8 @@ in
     telegram-desktop
     nvtopPackages.nvidia
     vesktop
+    discord
+    discord-canary
     keepassxc
     obsidian
     imv
@@ -262,6 +264,12 @@ in
       };
       momentos = {
         HostName = "192.168.1.82";
+        User = "jonathan";
+        IdentityFile = "~/.ssh/id_ed25519";
+        IdentitiesOnly = "yes";
+      };
+      k3s = {
+        HostName = "192.168.1.119";
         User = "jonathan";
         IdentityFile = "~/.ssh/id_ed25519";
         IdentitiesOnly = "yes";

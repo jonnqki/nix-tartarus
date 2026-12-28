@@ -35,7 +35,9 @@
     enable = true;
     enableVirtualCamera = true;
     package = pkgs.symlinkJoin {
-      name = "obs-studio-nvenc";
+      # nixpkgs' OBS module wrapper reads pname + version from this package
+      pname = "obs-studio-nvenc";
+      inherit (pkgs.obs-studio) version;
       paths = [ pkgs.obs-studio ];
       nativeBuildInputs = [ pkgs.makeWrapper ];
       postBuild = ''

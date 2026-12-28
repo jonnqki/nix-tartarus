@@ -123,7 +123,7 @@ in
     xwayland-satellite
     swaybg
     fuzzel
-    waypaper
+    #waypaper
     awww
     quickshell
     orca
@@ -135,7 +135,7 @@ in
 
     # Applications
     telegram-desktop
-    nvtopPackages.nvidia
+    nvtop
     vesktop
     discord
     discord-canary

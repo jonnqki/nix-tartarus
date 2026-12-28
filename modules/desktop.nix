@@ -4,6 +4,7 @@
 {
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true; # Steam
+  security.polkit.enablePkexecWrapper = true;
   services.displayManager.sddm = {
     enable = true;
     wayland.enable = true;

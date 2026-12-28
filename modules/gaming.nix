@@ -58,19 +58,6 @@ in
       # doesn't provide aws-lc. Drop this override once nixpkgs adds it.
       # Wrapped (not postFixup) so adding env vars doesn't recompile the app.
       # WebKitGTK's DMA-BUF renderer is slow on NVIDIA + Wayland.
-      (symlinkJoin {
-        name = "deadlock-mod-manager-wrapped";
-        paths = [
-          (deadlock-mod-manager.overrideAttrs (old: {
-            buildInputs = (old.buildInputs or [ ]) ++ [ aws-lc ];
-          }))
-        ];
-        nativeBuildInputs = [ makeWrapper ];
-        postBuild = ''
-          wrapProgram $out/bin/deadlock-mod-manager \
-            --set WEBKIT_DISABLE_DMABUF_RENDERER 1
-        '';
-      })
     ];
   };
 }

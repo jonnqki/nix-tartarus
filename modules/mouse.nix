@@ -2,5 +2,5 @@
 
 {
   # Solaar GUI for Logitech devices
-  programs.solaar.enable = true;
+  #programs.solaar.enable = true;
 }

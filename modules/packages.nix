@@ -13,6 +13,7 @@
       sbctl
       ddcutil
       gparted
+      parted
 
       # Networking
       mullvad-vpn

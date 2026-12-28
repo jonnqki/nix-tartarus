@@ -18,7 +18,7 @@ order = [ "default", "test", "barszddcszcx", "new" ]
     thickness = 105
 
     [bar.default]
-    background_opacity = 0.64999998547136784
+    background_opacity = 0.6499999854713678
     border = "surface"
     border_width = 1.0
     capsule = true
@@ -54,7 +54,7 @@ order = [ "default", "test", "barszddcszcx", "new" ]
 
     [bar.new]
     auto_hide_reserve_space = false
-    background_opacity = 0.99999997764825821
+    background_opacity = 0.9999999776482582
     enabled = true
     font_family = "MesloLGS Nerd Font"
     padding = 17
@@ -97,7 +97,7 @@ order = [ "default", "test", "barszddcszcx", "new" ]
 
 [brightness]
 enable_ddcutil = true
-minimum_brightness = 0.050000000000000003
+minimum_brightness = 0.05
 
 [calendar]
 enabled = true
@@ -121,7 +121,7 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
     box_height = 0.0
     box_width = 0.0
     cx = 170.0
-    cy = 135.19999694824219
+    cy = 135.1999969482422
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 2560.0
@@ -138,7 +138,7 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
     box_height = 96.0
     box_width = 96.0
     cx = 304.0
-    cy = 135.19999694824219
+    cy = 135.1999969482422
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 2560.0
@@ -147,10 +147,10 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
 
         [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
         background = false
-        bloom_intensity = 0.80000000000000004
+        bloom_intensity = 0.8
         inner_diameter = 0.0
         primary_color = "tertiary"
-        rotation_speed = 0.60000000000000009
+        rotation_speed = 0.6000000000000001
         secondary_color = "on_secondary"
         sensitivity = 1.2000000000000002
         visualization_mode = "all"
@@ -219,7 +219,7 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
         background_color = "primary"
-        background_opacity = 0.17000000000000001
+        background_opacity = 0.17
         background_radius = 12.0
         center_password_text = true
         input_opacity = 1.0
@@ -248,7 +248,7 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
         background_color = "primary"
-        background_opacity = 0.23999999999999999
+        background_opacity = 0.24
         background_radius = 12.0
         center_password_text = true
         input_opacity = 1.0
@@ -390,7 +390,7 @@ temperature_day = 5800
 history_retention_hours = 1
 
 [osd]
-background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 enabled = false
 monitors = []
 
@@ -505,16 +505,16 @@ directory = "/home/jonathan/Pictures/Wallpapers"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/jonathan/Pictures/Wallpapers/Frieren.png"
+    path = "/home/jonathan/Pictures/Wallpapers/nix-confuscated.png"
 
     [wallpaper.last]
-    path = "/home/jonathan/Pictures/Wallpapers/Frieren.png"
+    path = "/home/jonathan/Pictures/Wallpapers/nix-confuscated.png"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/jonathan/Pictures/Wallpapers/Frieren.png"
+    path = "/home/jonathan/Pictures/Wallpapers/nix-confuscated.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/jonathan/Pictures/Wallpapers/Frieren.png"
+    path = "/home/jonathan/Pictures/Wallpapers/nix-confuscated.png"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/jonathan/Pictures/Wallpapers/wallhaven-9oegmw.jpg"
@@ -527,7 +527,7 @@ capsule_padding = 27
 capsule_radius = "auto"
 color_2 = "secondary"
 interactive = false
-scale = 0.69999999999999996
+scale = 0.7
 width = 93
 
 [widget.battery]
@@ -547,7 +547,7 @@ type = "alexander/game-launcher:launcher"
 
 [widget.network]
 icon_color = "primary"
-scale = 0.94999999999999996
+scale = 0.95
 show_vpn_label = true
 vpn_status = "both"
 
@@ -560,14 +560,14 @@ color = "primary"
 display = "graph"
 icon_color = "secondary"
 label_min_width = 16
-scale = 0.65000000000000002
+scale = 0.65
 
 [widget.tray]
 detached_panel = true
 drawer = true
 drawer_columns = 4
 drawer_item_size = 14.0
-scale = 0.65000000000000002
+scale = 0.65
 
 [widget.volume]
 font_family = "JetBrainsMonoNL Nerd Font"

@@ -505,16 +505,16 @@ directory = "/home/jonathan/Pictures/Wallpapers"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/jonathan/Pictures/Wallpapers/nix-confuscated.png"
+    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-rdeer1.jpg"
 
     [wallpaper.last]
-    path = "/home/jonathan/Pictures/Wallpapers/nix-confuscated.png"
+    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-rdeer1.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/jonathan/Pictures/Wallpapers/nix-confuscated.png"
+    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-rdeer1.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/jonathan/Pictures/Wallpapers/nix-confuscated.png"
+    path = "/home/jonathan/Pictures/Wallpapers/wallhaven-rdeer1.jpg"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/jonathan/Pictures/Wallpapers/wallhaven-9oegmw.jpg"

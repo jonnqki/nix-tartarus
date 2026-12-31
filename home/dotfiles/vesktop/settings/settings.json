@@ -442,7 +442,8 @@
         "ShowHiddenChannels": {
             "enabled": true,
             "showMode": 0,
-            "hideUnreads": true
+            "hideUnreads": true,
+            "channelFilter": 0
         },
         "ShowHiddenThings": {
             "enabled": true,
@@ -629,6 +630,12 @@
         },
         "BetterYouTubeEmbeds": {
             "enabled": false
+        },
+        "AutoDNDWhilePlaying": {
+            "enabled": false
+        },
+        "EditUsers": {
+            "enabled": false
         }
     },
     "uiElements": {
@@ -642,11 +649,12 @@
         "logLimit": 50
     },
     "cloud": {
-        "authenticated": true,
+        "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": true,
-        "settingsSyncVersion": 1795756021487
+        "settingsSyncVersion": 1798499937576
     },
     "nativeTitleBar": false,
-    "disableBackgroundOptimization": true
+    "disableBackgroundOptimization": true,
+    "blockPhoenix": true
 }
